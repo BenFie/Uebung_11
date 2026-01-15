@@ -11,7 +11,6 @@ public class H1_main {
 		Node b = new Node(c);
 		Node a = new Node(b);
 		
-		System.out.println(distance(a, d));
 	}
 	
 	

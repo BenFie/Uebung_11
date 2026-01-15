@@ -1,20 +1,10 @@
 package h3;
 
-import java.util.Arrays;
-
 public class H3_main {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		int[] a1 = { 3, 1, 2, 9, 5 };
-        int[] a2 = { 5, -1, 5, 0 };
-        int[] a3 = { };
-        int[] a4 = { 7 };
-
-        System.out.println(Arrays.toString(mergeSort(a1)));
-        System.out.println(Arrays.toString(mergeSort(a2)));
-        System.out.println(Arrays.toString(mergeSort(a3)));
-        System.out.println(Arrays.toString(mergeSort(a4)));
+		
 	}
 
 	public static int[] mergeSort(int[] a) {
