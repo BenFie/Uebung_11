@@ -4,7 +4,7 @@ public class H2_main {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-benchmark(40);	
+benchmark(66);	
 
 	}
 
